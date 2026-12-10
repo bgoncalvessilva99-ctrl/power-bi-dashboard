@@ -1,99 +1,120 @@
-📊 Portfólio Power BI | Business Intelligence & Performance
-👨‍💻 Sobre mim
+# 📊 Portfólio Power BI | BI & Performance Analytics
 
-Profissional com aproximadamente 6 anos de experiência em operações e análise de crédito imobiliário, com atuação em indicadores de desempenho, SLA, controles operacionais e relatórios gerenciais.
+## 👨‍💻 Sobre mim
 
-Atualmente, curso Análise e Desenvolvimento de Sistemas e direciono minha carreira para Business Intelligence e Performance Analytics, unindo experiência de negócio e competências técnicas em análise de dados.
+Sou Bruno Gonçalves da Silva, profissional com aproximadamente 6 anos de experiência em operações e análise de crédito imobiliário, com atuação em indicadores de desempenho, SLA, produtividade, controles operacionais e relatórios gerenciais.
 
-🛠️ Competências técnicas
+Atualmente, curso Análise e Desenvolvimento de Sistemas e direciono minha carreira para Business Intelligence, Performance Analytics e Análise de Dados.
 
-- Power BI
-- DAX
-- Power Query
-- Modelagem de dados
-- SQL
-- Excel Avançado
-- Python
-- Análise de KPIs
-- Análise temporal
-- Visualização de dados
-- Business Intelligence
+Meu objetivo é combinar experiência de negócio e conhecimentos técnicos para transformar dados em informações relevantes para a tomada de decisões.
 
-📂 Projetos desenvolvidos
+## 🎯 Objetivo profissional
 
-### 01 — Dashboard de Suporte
+- Analista de Business Intelligence Jr.
+- Analista de Performance.
+- Analista de Dados Jr.
+- Analista de MIS.
 
-Dashboard voltado ao acompanhamento da performance operacional e dos indicadores de atendimento.
+## 🛠️ Competências técnicas
 
-**Principais análises:**
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+- Power BI e visualização de dados.
+- DAX e Power Query.
+- Modelagem dimensional.
+- Excel Avançado.
+- SQL.
+- Python.
+- Análise de KPIs.
+- Monitoramento de SLA.
+- Análise de produtividade.
+- Inteligência temporal.
+- Relatórios gerenciais.
+
+---
+
+# 📂 Projetos desenvolvidos
+
+## 01 — Dashboard de Suporte
+
+![Dashboard de Suporte](https://raw.githubusercontent.com/bgoncalvessilva99-ctrl/power-bi-dashboard/main/01-dashboard-suporte/dashboard-suporte.png)
+
+Dashboard voltado ao acompanhamento da performance operacional, produtividade, resolução de atendimentos e cumprimento de SLA.
+
+**Principais indicadores:**
 
 - Volume de atendimentos.
 - Atendimentos resolvidos e não resolvidos.
 - Cumprimento de SLA.
-- Evolução mensal dos atendimentos.
 - Desempenho por colaborador.
-- Distribuição dos atendimentos por situação.
 
-**Objetivo de negócio:** monitorar a eficiência operacional, identificar gargalos e apoiar a melhoria dos processos de atendimento.
+[📂 Acessar projeto completo](https://github.com/bgoncalvessilva99-ctrl/power-bi-dashboard/tree/main/01-dashboard-suporte)
 
-### 02 — Dashboard Comercial
+---
 
-Painel gerencial desenvolvido para acompanhar indicadores comerciais e apoiar decisões estratégicas.
+## 02 — Dashboard Comercial
 
-**Principais análises:**
+![Dashboard Comercial](https://raw.githubusercontent.com/bgoncalvessilva99-ctrl/power-bi-dashboard/main/02-dashboard-comercial/Overview%20geral.png)
+
+Dashboard desenvolvido para acompanhamento de indicadores comerciais, análise de vendas e monitoramento de resultados.
+
+**Principais indicadores:**
 
 - Faturamento.
 - Quantidade vendida.
 - Ticket médio.
 - Comparação com o ano anterior.
-- Evolução temporal do faturamento.
-- Desempenho por produto e localização.
+- Ranking de desempenho comercial.
 
-**Recursos técnicos:**
+[📂 Acessar projeto completo](https://github.com/bgoncalvessilva99-ctrl/power-bi-dashboard/tree/main/02-dashboard-comercial)
 
-- Modelagem dimensional.
-- Relacionamento entre tabelas fato e dimensão.
-- Tabela calendário personalizada.
-- Medidas DAX.
-- Filtros dinâmicos.
+---
 
-**Objetivo de negócio:** identificar tendências comerciais e oportunidades de melhoria nos resultados.
+## 03 — Dashboard Financeiro Integrado
 
-### 03 — Dashboard Financeiro Integrado
+![Dashboard Financeiro](https://raw.githubusercontent.com/bgoncalvessilva99-ctrl/power-bi-dashboard/main/03-dashboard-financeiro/Dashboard%20Financeiro%20-%20Lucro%20e%20margem.png)
 
-Projeto direcionado à análise de indicadores financeiros, modelagem de dados e acompanhamento temporal dos resultados.
+Dashboard direcionado à análise da performance financeira, rentabilidade e acompanhamento do fluxo de caixa.
 
-**Principais análises:**
+**Principais indicadores:**
 
 - Lucro operacional.
 - Margem de contribuição.
 - Receita líquida.
 - Custos fixos e variáveis.
 - Saldo de caixa.
-- Projeção de fluxo de caixa.
 
-**Objetivo de negócio:** apoiar o acompanhamento da saúde financeira e a tomada de decisões estratégicas.
+[📂 Acessar projeto completo](https://github.com/bgoncalvessilva99-ctrl/power-bi-dashboard/tree/main/03-dashboard-financeiro)
 
-### 04 — Dashboard de Recursos Humanos
+---
 
-Painel desenvolvido para acompanhamento de indicadores estratégicos de gestão de pessoas.
+## 04 — Dashboard de Recursos Humanos
 
-**Principais análises:**
+![Dashboard de RH](https://raw.githubusercontent.com/bgoncalvessilva99-ctrl/power-bi-dashboard/main/04-dashboard-rh/Dash_RH...png)
 
-- Quantidade de colaboradores ativos.
+Dashboard voltado à análise de indicadores de gestão de pessoas e acompanhamento da movimentação de colaboradores.
+
+**Principais indicadores:**
+
 - Contratações e desligamentos.
+- Colaboradores ativos.
 - Turnover.
-- Distribuição por gênero e cargo.
-- Quantidade de colaboradores por departamento.
-- Evolução mensal das movimentações.
+- Distribuição por cargo e departamento.
 
-**Objetivo de negócio:** transformar dados de recursos humanos em informações relevantes para o planejamento e a gestão de pessoas.
+[📂 Acessar projeto completo](https://github.com/bgoncalvessilva99-ctrl/power-bi-dashboard/tree/main/04-dashboard-rh)
 
-### 05 — Dashboard de Compras
+---
 
-Dashboard gerencial voltado ao monitoramento dos processos de aquisição e desempenho de compras.
+## 05 — Dashboard de Compras
 
-**Principais análises:**
+![Dashboard de Compras](https://raw.githubusercontent.com/bgoncalvessilva99-ctrl/power-bi-dashboard/main/05-dashboard-compras/Dashboard%20compras.png)
+
+Dashboard desenvolvido para acompanhamento dos processos de aquisição, controle de custos e análise de fornecedores.
+
+**Principais indicadores:**
 
 - Valor total de compras.
 - Quantidade comprada.
@@ -101,16 +122,31 @@ Dashboard gerencial voltado ao monitoramento dos processos de aquisição e dese
 - Compras por fornecedor.
 - Compras por produto.
 
-**Objetivo de negócio:** apoiar o controle de custos, a avaliação de fornecedores e a identificação de oportunidades de negociação.
-
-## 🎯 Objetivo profissional
-
-Atuar como Analista de Business Intelligence Jr ou Analista de Performance, aplicando conhecimentos em análise de dados, indicadores, modelagem e visualização para apoiar decisões estratégicas e operacionais.
-
-## 🔗 Contato
-
-LinkedIn: linkedin.com/in/bruno-goncalves-da-silva-22b76315b
+[📂 Acessar projeto completo](https://github.com/bgoncalvessilva99-ctrl/power-bi-dashboard/tree/main/05-dashboard-compras)
 
 ---
 
-Portfólio de projetos práticos desenvolvidos para demonstrar competências em Business Intelligence, Data Analytics e Performance Analytics.
+## 🎓 Formação acadêmica
+
+- Análise e Desenvolvimento de Sistemas — Em andamento.
+
+## 📜 Certificações e conhecimentos
+
+- Power BI.
+- SQL — Projetos práticos.
+- Cisco Python Essentials 1.
+- Excel Avançado.
+
+## 🤝 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bruno-gon%C3%A7alves-da-silva-22b76315b)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bgoncalvessilva99-ctrl)
+
+---
+
+**Desenvolvido por Bruno Gonçalves da Silva**
+
+Transformando dados em informações para decisões estratégicas.
+
+Business Intelligence | Performance Analytics | Data Analytics
